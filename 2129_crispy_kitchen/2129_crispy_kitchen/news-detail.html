@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Crispy Kitchen - News Page</title>
+
+    <!-- CSS FILES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="css/bootstrap-icons.css" rel="stylesheet">
+
+    <link href="css/tooplate-crispy-kitchen.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" rel="stylesheet">
+    <!--
+
+Tooplate 2129 Crispy Kitchen
+
+https://www.tooplate.com/view/2129-crispy-kitchen
+
+-->
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .news-card {
+            max-width: 316px;
+            margin: 0 auto;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            background: white;
+            transition: transform 0.3s ease;
+        }
+        
+        .news-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .news-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .news-content {
+            padding: 20px;
+        }
+        
+        .news-title {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: #333;
+            font-weight: 600;
+        }
+        
+        .news-excerpt {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .news-meta {
+            display: flex;
+            justify-content: space-between;
+            color: #888;
+            font-size: 0.9rem;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+        
+        @media (max-width: 576px) {
+            .news-card {
+                max-width: 100%;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-white shadow-lg">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <a class="navbar-brand" href="index.html">
+                Crispy Kitchen
+            </a>
+
+            <div class="d-lg-none">
+                <button type="button" class="custom-btn btn btn-danger" data-bs-toggle="modal"
+                    data-bs-target="#BookingModal">Reservation</button>
+            </div>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">Story</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="news.html">Our Updates</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="d-none d-lg-block">
+                <button type="button" class="custom-btn btn btn-danger" data-bs-toggle="modal"
+                    data-bs-target="#BookingModal">Reservation</button>
+            </div>
+
+        </div>
+    </nav>
+
+    <main>
+
+        <header class="site-header site-news-detail-header">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-12">
+                        <h2>Learning a fine dining experience</h2>
+                    </div>
+
+                </div>
+            </div>
+        </header>
+
+        <section class="news-detail section-padding pt-0">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-lg-12 col-12">
+                        <img src="images/news/news-detail-header.jpg" class="img-fluid news-detail-image"
+                            alt="fine dining experience">
+
+                        <div class="col-lg-10 col-10 mx-auto mt-5">
+
+                            <h4 class="mb-3">The best fine-dining experience at Crispy Kitchen</h4>
+
+                            <p>Phasellus in augue at quam ornare malesuada. Sed magna lorem, dapibus nec lorem sed,
+                                pretium vulputate ante. In porttitor sapien urna, eu vulputate arcu pharetra non.
+                                Vivamus nec nulla quis leo sodales semper. Quisque sed ultricies tortor. Fusce porta
+                                pretium tellus, sit amet vulputate orci.</p>
+
+                            <ul class="list">
+                                <li class="list-item">Pasta stats published in the International</li>
+
+                                <li class="list-item">Rice flour, or legumes such as beans</li>
+
+                                <li class="list-item">Belgian family developed major food poisoning symptoms</li>
+                            </ul>
+
+                            <p>Pasta is a type of food typically made from an unleavened dough of wheat flour mixed with
+                                water or eggs, and formed into sheets or other shapes, then cooked by boiling or baking.
+                                Rice flour, or legumes such as beans or lentils, are sometimes used in place of wheat
+                                flour to yield a different taste</p>
+
+                            <div class="ratio ratio-16x9 my-5">
+                                <iframe width="560" height="315"
+                                    src="https://www.youtube.com/embed/6vebbDZxoKE?controls=0"
+                                    title="YouTube video player" frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen></iframe>
+                            </div>
+
+                            <p>Crispy Kitchen is free Bootstrap 5 HTML template provided by Tooplate. You are free to
+                                use this layout for commercial purposes. You are NOT allowed to redistribute the
+                                template ZIP file on any template donwnload website. Please <a
+                                    href="https://www.tooplate.com/contact" target="_blank">contact us</a> for more
+                                information.</p>
+
+                            <h5 class="mt-4 mb-3">Pasta with Cream Sauce Recipe</h5>
+
+                            <p>Pasta is a type of food typically made from an unleavened dough of wheat flour mixed with
+                                water or eggs, and formed into sheets or other shapes, then cooked by boiling or baking.
+                                Rice flour, or legumes such as beans or lentils, are sometimes used in place of wheat
+                                flour to yield a different taste</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="comments section-padding">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-12">
+                        <h4 class="text-center mb-4">Comment Box</h4>
+                    </div>
+
+                    <div class="col-lg-7 col-12 mx-auto">
+                        <form id="commentForm" class="custom-form comment-form" action="#" method="post" role="form">
+
+                            <input type="text" name="comment-name" id="comment-name" class="form-control"
+                                placeholder="Your Name" required>
+
+                            <input type="email" name="comment-email" id="comment-email" pattern="[^ @]*@[^ @]*"
+                                class="form-control" placeholder="Your Email" required="">
+
+                            <textarea class="form-control" rows="5" id="comment" name="comment"
+                                placeholder="Write a comment" required></textarea>
+
+                            <div class="col-lg-3 col-4 mx-auto">
+                                <button type="submit" class="form-control" id="comment-submit">Submit</button>
+                            </div>
+                        </form>
+                        <hr>
+                        <div id="comments-list"></div>
+
+                        <div class="news-author d-flex flex-wrap align-items-center">
+                            <img src="images/author/alexander-hipp-iEEBWgY_6lA-unsplash.jpg"
+                                class="img-fluid news-author-image" alt="">
+
+                            <div class="ms-4 w-50">
+                                <p class="mb-2">Donec pharetra tellus nulla, aliquam elementum lorem hendrerit non.</p>
+
+                                <a href="#">David Martin</a>
+                            </div>
+
+                            <span class="ms-auto" id="timeAgo"></span>
+                        </div>
+
+                        <div class="news-author d-flex flex-wrap align-items-center">
+                            <img src="images/author/shoeib-abolhassani-ojl7T2Ah93U-unsplash.jpg"
+                                class="img-fluid news-author-image" alt="">
+
+                            <div class="ms-4 w-50">
+                                <p class="mb-2">Quisque non libero ut mauris fermentum efficitur ac ut nibh.</p>
+
+                                <a href="#">Jessica Noel</a>
+                            </div>
+
+                            <span class="ms-auto">3 days ago</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الأخبار ذات الصلة - التعديل هنا فقط -->
+        <section class="related-news section-padding bg-white">
+            <div class="container">
+                <div class="row">
+                    <h2 class="text-center mb-lg-5 mb-4">Related News</h2>
+
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="news-thumb mb-4">
+                            <a href="news-detail.html">
+                                <img src="images/news/gilles-lambert-S_LhjpfIdm4-unsplash.jpg" class="img-fluid news-image" alt="">
+                            </a>
+                            
+                            <div class="news-text-info">
+                                <span class="category-tag me-3 bg-info">Promotions</span>
+                                <strong>12 April 2022</strong>
+                                <h5 class="news-title mt-2">
+                                    <a href="news-detail.html" class="news-title-link">Is Coconut good for your health?</a>
+                                </h5>
+                            </div>
+                        </div> 
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="news-thumb mb-4">
+                            <a href="news-detail.html">
+                                <img src="images/news/ella-olsson-mmnKI8kMxpc-unsplash.jpg" class="img-fluid news-image" alt="">
+                            </a>
+                            
+                            <div class="news-text-info">
+                                <span class="category-tag me-3 bg-info">Career</span>
+                                <strong>18 April 2022</strong>
+                                <h5 class="news-title mt-2">
+                                    <a href="news-detail.html" class="news-title-link">How to run a sushi business?</a>
+                                </h5>
+                            </div>
+                        </div> 
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="news-thumb mb-4">
+                            <a href="news-detail.html">
+                                <img src="images/news/louis-hansel-GiIiRV0FjwU-unsplash.jpg" class="img-fluid news-image" alt="">
+                            </a>
+                            
+                            <div class="news-text-info">
+                                <span class="category-tag me-3 bg-info">Meeting</span>
+                                <strong>30 April 2022</strong>
+                                <h5 class="news-title mt-2">
+                                    <a href="news-detail.html" class="news-title-link">Learning a fine dining experience</a>
+                                </h5>
+                            </div>
+                        </div> 
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter section-padding">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-lg-6 col-12">
+                        <img src="images/charles-deluvio-FdDkfYFHqe4-unsplash.jpg" class="img-fluid newsletter-image"
+                            alt="">
+                    </div>
+
+                    <div class="col-lg-6 col-12 d-flex align-items-center mt-5 mt-lg-0 mx-auto">
+                        <div class="subscribe-form-wrap">
+                            <h4 class="mb-0">Our Newsletter</h4>
+
+                            <p>The food news every day</p>
+
+                            <form id="subscribeForm" class="custom-form subscribe-form mt-4" role="form">
+                                <input type="email" name="subscribe-email" id="subscribe-email" pattern="[^ @]*@[^ @]*"
+                                    class="form-control" placeholder="Your email address" required="">
+
+                                <button type="submit" class="form-control mb-3" id="subscribe">Subscribe</button>
+
+                                <small>By signing up, you agree to our Privacy Notice and the data policy</small>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer section-padding">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-12">
+                    <h4 class="text-white mb-4 me-5">Crispy Kitchen</h4>
+                </div>
+
+                <div class="col-lg-4 col-md-7 col-xs-12 tooplate-mt30">
+                    <h6 class="text-white mb-lg-4 mb-3">Location</h6>
+
+                    <p>121 Einstein Loop N, Bronx, NY 10475, United States</p>
+
+                    <a href="https://goo.gl/maps/wZVGLA7q64uC1s886" class="custom-btn btn btn-dark mt-2">Directions</a>
+                </div>
+
+                <div class="col-lg-4 col-md-5 col-xs-12 tooplate-mt30">
+                    <h6 class="text-white mb-lg-4 mb-3">Opening Hours</h6>
+
+                    <p class="mb-2">Monday - Friday</p>
+
+                    <p>10:00 AM - 08:00 PM</p>
+
+                    <p>Tel: <a href="tel: 010-02-0340" class="tel-link">010-02-0340</a></p>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-xs-12 tooplate-mt30">
+                    <h6 class="text-white mb-lg-4 mb-3">Social</h6>
+
+                    <ul class="social-icon">
+                        <li><a href="#" class="social-icon-link bi-facebook"></a></li>
+
+                        <li><a href="#" class="social-icon-link bi-instagram"></a></li>
+
+                        <li><a href="#" class="social-icon-link bi-twitter"></a></li>
+
+                        <li><a href="#" class="social-icon-link bi-youtube"></a></li>
+                    </ul>
+
+                    <p class="copyright-text tooplate-mt60">Copyright © 2022 Crispy Kitchen Co., Ltd.
+                        <br>Design: <a rel="nofollow" href="https://www.tooplate.com/" target="_blank">Tooplate</a>
+                    </p>
+
+                </div>
+
+            </div><!-- row ending -->
+
+        </div><!-- container ending -->
+
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal fade" id="BookingModal" tabindex="-1" aria-labelledby="BookingModal" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="mb-0">Reserve a table</h3>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body d-flex flex-column justify-content-center">
+                    <div class="booking">
+
+                        <form class="booking-form row" role="form" action="#" method="post">
+                            <div class="col-lg-6 col-12">
+                                <label for="name" class="form-label">Full Name</label>
+
+                                <input type="text" name="name" id="name" class="form-control" placeholder="Your Name"
+                                    required>
+                            </div>
+
+                            <div class="col-lg-6 col-12">
+                                <label for="email" class="form-label">Email Address</label>
+
+                                <input type="email" name="email" id="email" pattern="[^ @]*@[^ @]*" class="form-control"
+                                    placeholder="your@email.com" required>
+                            </div>
+
+                            <div class="col-lg-6 col-12">
+                                <label for="phone" class="form-label">Phone Number</label>
+
+                                <input type="telephone" name="phone" id="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                                    class="form-control" placeholder="123-456-7890">
+                            </div>
+
+                            <div class="col-lg-6 col-12">
+                                <label for="people" class="form-label">Number of persons</label>
+
+                                <input type="text" name="people" id="people" class="form-control"
+                                    placeholder="12 persons">
+                            </div>
+
+                            <div class="col-lg-6 col-12">
+                                <label for="date" class="form-label">Date</label>
+
+                                <input type="date" name="date" id="date" value="" class="form-control">
+                            </div>
+
+                            <div class="col-lg-6 col-12">
+                                <label for="time" class="form-label">Time</label>
+
+                                <select class="form-select form-control" name="time" id="time">
+                                    <option value="5" selected>5:00 PM</option>
+                                    <option value="6">6:00 PM</option>
+                                    <option value="7">7:00 PM</option>
+                                    <option value="8">8:00 PM</option>
+                                    <option value="9">9:00 PM</option>
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <label for="message" class="form-label">Special Request</label>
+
+                                <textarea class="form-control" rows="4" id="message" name="message"
+                                    placeholder=""></textarea>
+                            </div>
+
+                            <div class="col-lg-4 col-12 ms-auto">
+                                <button type="submit" class="form-control">Submit Request</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="modal-footer"></div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <script src="js/custom.js"></script>
+
+    <script>
+        const API_BASE = 'http://127.0.0.1:8000/api';
+
+        // Improved function to calculate time ago in English
+        function getTimeAgo(date) {
+            // Check if input is a valid Date object
+            if (!(date instanceof Date) || isNaN(date)) {
+                return "Invalid date";
+            }
+
+            const now = new Date();
+
+            // Check for future dates
+            if (date > now) {
+                return "In the future";
+            }
+
+            const diff = Math.floor((now - date) / 1000);
+
+            // Moments and less than a minute
+            if (diff < 60) return "Just now";
+
+            // Minutes (1-59)
+            if (diff < 3600) {
+                const minutes = Math.floor(diff / 60);
+                return `${minutes} ${minutes === 1 ? 'minute' : 'minutes'} ago`;
+            }
+
+            // Hours (1-23)
+            if (diff < 86400) {
+                const hours = Math.floor(diff / 3600);
+                return `${hours} ${hours === 1 ? 'hour' : 'hours'} ago`;
+            }
+
+            // Days (1-6)
+            if (diff < 604800) {
+                const days = Math.floor(diff / 86400);
+                return `${days} ${days === 1 ? 'day' : 'days'} ago`;
+            }
+
+            // Weeks (1-3)
+            if (diff < 2592000) { // ≈ 30 days
+                const weeks = Math.floor(diff / 604800);
+                return `${weeks} ${weeks === 1 ? 'week' : 'weeks'} ago`;
+            }
+
+            // Months (1-11)
+            if (diff < 31536000) { // ≈ 365 days
+                const months = Math.floor(diff / 2592000);
+                return `${months} ${months === 1 ? 'month' : 'months'} ago`;
+            }
+
+            // Years
+            const years = Math.floor(diff / 31536000);
+            return `${years} ${years === 1 ? 'year' : 'years'} ago`;
+        }
+
+        // Function to get official avatar - صورة رسمية واحدة للجميع
+        function getOfficialAvatar() {
+            return "images/logo.png"; // استخدم شعار المطعم أو صورة رسمية
+        }
+
+        // XSS security function
+        function escapeHtml(unsafe) {
+            return unsafe
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        // دالة لجلب الأخبار ذات الصلة
+        async function loadRelatedNews() {
+            try {
+                const response = await fetch(`${API_BASE}/news`);
+                if (!response.ok) throw new Error('Failed to load related news');
+                
+                const data = await response.json();
+                const allNews = data.data || data;
+                
+                // عرض 3 أخبار عشوائية
+                const relatedNews = allNews.slice(0, 3);
+                
+                renderRelatedNews(relatedNews);
+            } catch (error) {
+                console.error('Error loading related news:', error);
+                // إظهار الأخبار الافتراضية في حالة الخطأ
+                showDefaultNews();
+            }
+        }
+
+        // دالة لعرض الأخبار ذات الصلة
+        function renderRelatedNews(newsList) {
+            const container = document.querySelector('.related-news .row');
+            
+            // إزالة الأخبار الحالية
+            const existingNews = container.querySelectorAll('.col-lg-4');
+            existingNews.forEach(news => news.remove());
+            
+            if (newsList.length === 0) {
+                showDefaultNews();
+                return;
+            }
+
+            newsList.forEach(news => {
+                const imageSrc = news.image_url || (news.image ? `${API_BASE}/images/news/${news.image}` : getDefaultImage(news.category));
+                const publishDate = news.publish_date ? formatDate(news.publish_date) : getDefaultDate();
+                const category = news.category || getDefaultCategory();
+                
+                const newsElement = document.createElement('div');
+                newsElement.className = 'col-lg-4 col-md-6 col-12';
+                newsElement.innerHTML = `
+                    <div class="news-thumb mb-4">
+                        <a href="news-detail.html?id=${news.id}">
+                            <img src="${imageSrc}" 
+                                 class="img-fluid news-image" 
+                                 alt="${escapeHtml(news.title)}"
+                                 onerror="this.src='${getDefaultImage(category)}'">
+                        </a>
+                        <div class="news-text-info">
+                            <span class="category-tag me-3 ${getCategoryClass(category)}">${category}</span>
+                            <strong>${publishDate}</strong>
+                            <h5 class="news-title mt-2">
+                                <a href="news-detail.html?id=${news.id}" class="news-title-link">
+                                    ${escapeHtml(news.title)}
+                                </a>
+                            </h5>
+                        </div>
+                    </div> 
+                `;
+                
+                container.appendChild(newsElement);
+            });
+        }
+
+        // دالة لعرض الأخبار الافتراضية
+        function showDefaultNews() {
+            // الأخبار الافتراضية ستبقى كما هي في HTML
+            console.log('Showing default news');
+        }
+
+        // دالة للحصول على صورة افتراضية حسب التصنيف
+        function getDefaultImage(category) {
+            const defaultImages = {
+                'promotions': 'images/news/gilles-lambert-S_LhjpfIdm4-unsplash.jpg',
+                'career': 'images/news/ella-olsson-mmnKI8kMxpc-unsplash.jpg',
+                'meeting': 'images/news/louis-hansel-GiIiRV0FjwU-unsplash.jpg'
+            };
+            return defaultImages[category?.toLowerCase()] || 'images/news/gilles-lambert-S_LhjpfIdm4-unsplash.jpg';
+        }
+
+        // دالة للحصول على تصنيف افتراضي
+        function getDefaultCategory() {
+            const categories = ['Promotions', 'Career', 'Meeting'];
+            return categories[Math.floor(Math.random() * categories.length)];
+        }
+
+        // دالة للحصول على تاريخ افتراضي
+        function getDefaultDate() {
+            const dates = ['12 April 2022', '18 April 2022', '30 April 2022'];
+            return dates[Math.floor(Math.random() * dates.length)];
+        }
+
+        // دالة لتحديد كلاس الكاتيجوري
+        function getCategoryClass(category) {
+            const categoryClasses = {
+                'promotions': 'bg-info',
+                'career': 'bg-info', 
+                'meeting': 'bg-info',
+                'featured': 'bg-danger',
+                'news': 'bg-warning',
+                'events': 'bg-success'
+            };
+            
+            return categoryClasses[category?.toLowerCase()] || 'bg-info';
+        }
+
+        // دالة مساعدة لتنسيق التاريخ
+        function formatDate(dateString) {
+            try {
+                const date = new Date(dateString);
+                if (isNaN(date.getTime())) {
+                    return getDefaultDate();
+                }
+                
+                const day = date.getDate();
+                const month = date.toLocaleString('en-US', { month: 'long' });
+                const year = date.getFullYear();
+                return `${day} ${month} ${year}`;
+            } catch (error) {
+                console.error('Error formatting date:', error);
+                return getDefaultDate();
+            }
+        }
+
+        window.onload = function () {
+            // Toastr settings
+            toastr.options = {
+                "positionClass": "toast-bottom-right",
+                "timeOut": "3000"
+            }
+
+            // Calculate time ago for the first comment
+            const commentDate = new Date("2024-01-15T10:30:00"); // Example date
+            document.getElementById("timeAgo").textContent = getTimeAgo(commentDate);
+
+            const form = document.getElementById('commentForm');
+            const commentsList = document.getElementById('comments-list');
+            const subscribeForm = document.getElementById('subscribeForm');
+
+            // Load comments on startup
+            loadComments();
+
+            // Load related news
+            loadRelatedNews();
+
+            // Submit new comment
+            form.addEventListener('submit', handleSubmit);
+
+            // Handle newsletter subscription
+            subscribeForm.addEventListener('submit', handleSubscription);
+
+            async function loadComments() {
+                try {
+                    const response = await fetch('http://127.0.0.1:8000/api/comments');
+                    if (!response.ok) throw new Error('Failed to load comments');
+                    const comments = await response.json();
+                    renderComments(comments);
+                } catch (error) {
+                    toastr.error('Error loading comments');
+                    console.error('Error:', error);
+                }
+            }
+
+            async function handleSubmit(e) {
+                e.preventDefault();
+
+                const formData = new FormData(e.target);
+                const data = {
+                    name: formData.get('comment-name').trim(),
+                    email: formData.get('comment-email').trim(),
+                    comment: formData.get('comment').trim()
+                };
+
+                // Validate data
+                if (!validateForm(data)) return;
+
+                try {
+                    const response = await fetch('http://127.0.0.1:8000/api/comments', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(data)
+                    });
+
+                    if (!response.ok) {
+                        const errorData = await response.json();
+                        throw new Error(errorData.message || 'Failed to submit comment');
+                    }
+
+                    const result = await response.json();
+                    form.reset();
+                    addCommentToList(result.data);
+                    toastr.success('Your comment has been submitted successfully! ✅');
+                } catch (error) {
+                    toastr.error(error.message || 'Error submitting comment ❌');
+                    console.error('Error:', error);
+                }
+            }
+
+            function validateForm(data) {
+                if (!data.name || !data.email || !data.comment) {
+                    toastr.error('Please fill in all fields');
+                    return false;
+                }
+
+                if (!/\S+@\S+\.\S+/.test(data.email)) {
+                    toastr.error('Please enter a valid email address');
+                    return false;
+                }
+
+                return true;
+            }
+
+            function renderComments(comments) {
+                if (!commentsList) return;
+                commentsList.innerHTML = '';
+                comments.forEach(comment => addCommentToList(comment));
+            }
+
+            function addCommentToList(comment) {
+                if (!commentsList) return;
+
+                const timeAgo = getTimeAgo(new Date(comment.created_at));
+                const avatar = getOfficialAvatar(); // صورة رسمية واحدة للجميع
+
+                const commentElement = document.createElement('div');
+                commentElement.className = 'news-author d-flex flex-wrap align-items-center mb-4';
+
+                commentElement.innerHTML = `
+                    <div class="official-avatar-placeholder rounded-circle d-flex align-items-center justify-content-center bg-primary text-white fw-bold" style="width: 64px; height: 64px; font-size: 20px;">
+                        ${comment.name.charAt(0).toUpperCase()}
+                    </div>
+                    <div class="ms-4 w-50">
+                        <p class="mb-2">${escapeHtml(comment.comment)}</p>
+                        <a href="#" class="text-decoration-none">${escapeHtml(comment.name)}</a>
+                    </div>
+                    <span class="ms-auto text-muted">${timeAgo}</span>
+                `;
+
+                commentsList.appendChild(commentElement);
+            }
+
+            // Function to handle newsletter subscription
+            function handleSubscription(e) {
+                e.preventDefault();
+                
+                const emailInput = document.getElementById('subscribe-email');
+                const email = emailInput.value.trim();
+                
+                // Validate email
+                if (!email) {
+                    toastr.error('Please enter your email address');
+                    return;
+                }
+                
+                if (!/\S+@\S+\.\S+/.test(email)) {
+                    toastr.error('Please enter a valid email address');
+                    return;
+                }
+                
+                // Here you would typically send the email to your server
+                // For demonstration, we'll just show a success message
+                
+                // Simulate API call
+                setTimeout(() => {
+                    // Reset form
+                    subscribeForm.reset();
+                    
+                    // Show success message
+                    toastr.success('تم الاشتراك بنجاح! شكراً لك على الاشتراك في نشرتنا البريدية.');
+                }, 500);
+            }
+        }
+    </script>
+
+    <style>
+        .official-avatar-placeholder {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: 2px solid #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+    </style>
+</body>
+
+</html>
